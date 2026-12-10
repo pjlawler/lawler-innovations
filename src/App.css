@@ -25,15 +25,10 @@
 }
 
 .brand-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
-  background: linear-gradient(135deg, var(--sw) 0%, var(--av) 130%);
-  display: grid;
-  place-items: center;
-  color: #06080d;
-  font-weight: 800;
-  font-size: 0.92rem;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .brand small {

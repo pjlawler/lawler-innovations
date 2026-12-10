@@ -1,11 +1,12 @@
 import { Link, NavLink } from "react-router-dom"
+import mark from "../assets/lawler-mark.png"
 
 function Header() {
   return (
     <header className="header">
       <div className="container header-inner">
         <Link to="/" className="brand">
-          <span className="brand-mark">LI</span>
+          <img className="brand-mark" src={mark} alt="" />
           <span>
             Lawler Innovations
             <small>Software · Aviation</small>
